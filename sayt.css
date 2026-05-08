@@ -1,0 +1,12 @@
+.img{
+   
+    height: 200px;
+    object-fit: cover;
+
+}
+
+.ota_1{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, auto));
+    grid-auto-rows: minmax(200px, auto);
+}
